@@ -79,7 +79,7 @@ def decode_protobuf(binary):
         return None
 
 def make_request(enc_uid, token):
-    url = "https://clientbp.ggpolarbear.com/GetPlayerPersonalShow"
+    url = "https://client.ind.freefiremobile.com/GetPlayerPersonalShow"
     headers = {
         'User-Agent': "Dalvik/2.1.0 (Linux; U; Android 9; ASUS_Z01QD Build/PI)",
         'Connection': "Keep-Alive",
@@ -99,7 +99,7 @@ def make_request(enc_uid, token):
 
 # ✅ إصلاح: إضافة اسم للدالة - send_request
 async def send_request(enc_uid, token):
-    url = "https://clientbp.ggpolarbear.com/LikeProfile"
+    url = "https://client.ind.freefiremobile.com/LikeProfile"
     headers = {
         'User-Agent': "Dalvik/2.1.0 (Linux; U; Android 9; ASUS_Z01QD Build/PI)",
         'Connection': "Keep-Alive",
